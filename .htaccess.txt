@@ -1,0 +1,40 @@
+# เพิ่ม PHP upload limits (ใช้ได้เฉพาะเมื่อ AllowOverride All ใน httpd.conf)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 50M
+    php_value post_max_size       55M
+    php_value max_execution_time  120
+    php_value max_input_time      120
+    php_value memory_limit        256M
+</IfModule>
+
+# PHP 8.x (mod_php8)
+<IfModule mod_php8.c>
+    php_value upload_max_filesize 50M
+    php_value post_max_size       55M
+    php_value max_execution_time  120
+    php_value max_input_time      120
+    php_value memory_limit        256M
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# ป้องกัน directory listing
+Options -Indexes
+
+# ป้องกันเข้า includes/ โดยตรง
+<FilesMatch "^(config|auth|functions|project_log)\.php$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# อนุญาตแค่รูปภาพใน uploads/
+<FilesMatch "\.(php|php3|php4|php5|phtml)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>

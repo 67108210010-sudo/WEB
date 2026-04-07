@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --brown: #8B4513;
+    --light-brown: #D2B48C;
+    --yellow: #FFD700;
+    --light-yellow: #FFF8DC;
+}
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #f8f9fc;
+}
+
+/* Navbar และปุ่มหลัก */
+.bg-primary, .navbar.bg-primary {
+    background-color: var(--brown) !important;
+}
+.btn-primary {
+    background-color: var(--brown);
+    border-color: var(--brown);
+}
+.btn-primary:hover {
+    background-color: #6B3A0E;
+    border-color: #6B3A0E;
+}
+.btn-outline-primary {
+    color: var(--brown);
+    border-color: var(--brown);
+}
+.btn-outline-primary:hover {
+    background-color: var(--brown);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.4);
+}
+.text-primary {
+    color: var(--brown) !important;
+}
+.border-primary {
+    border-color: var(--brown) !important;
+}
+.progress-bar {
+    background-color: var(--brown);
+}
+.badge.bg-primary {
+    background-color: var(--brown) !important;
+}
+
+/* ปุ่มและแถบ warning ใช้สีเหลือง */
+.bg-warning, .badge.bg-warning {
+    background-color: var(--yellow) !important;
+    color: #000 !important;
+}
+.btn-warning {
+    background-color: var(--yellow);
+    border-color: var(--yellow);
+    color: #000;
+}
+.btn-warning:hover {
+    background-color: #e6c200;
+    border-color: #e6c200;
+}
+.btn-outline-warning {
+    color: #856404;
+    border-color: var(--yellow);
+}
+.btn-outline-warning:hover {
+    background-color: var(--yellow);
+    color: #000;
+}
+
+/* Hover effect for cards */
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(139, 69, 19, 0.15) !important;
+}
+
+/* Hover effect for card images */
+.hover-card img {
+    transition: transform 0.3s ease;
+}
+.hover-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Navbar brand */
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Dashboard cards (admin) */
+.border-left-primary {
+    border-left: 0.25rem solid var(--brown) !important;
+}
+.border-left-success {
+    border-left: 0.25rem solid #1cc88a !important;
+}
+.border-left-info {
+    border-left: 0.25rem solid #36b9cc !important;
+}
+.text-gray-300 {
+    color: #dddfeb !important;
+}
+.text-gray-800 {
+    color: #5a5c69 !important;
+}
+
+/* Table */
+.table thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+/* Modal header */
+.modal-header.bg-primary {
+    background-color: var(--brown) !important;
+    color: white;
+}
+.modal-header .btn-close-white {
+    filter: brightness(0) invert(1);
+}
+
+/* ปรับแต่ง badge */
+.badge {
+    font-weight: 500;
+}
+
+/* รูปโปรไฟล์ใน Navbar */
+.navbar-nav .nav-link .rounded-circle {
+    border: 2px solid #fff;
+}
+/* Hero Section */
+.hero-section {
+    margin-top: -1.5rem; /* ชดเชย padding ของ container */
+    border-bottom-left-radius: 3rem;
+    border-bottom-right-radius: 3rem;
+}
+
+/* Hover effect for cards */
+.hover-card {
+    transition: all 0.3s ease;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+.hover-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15) !important;
+}
+
+/* Card image */
+.card-img-top {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+/* Badge */
+.badge {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Progress bar */
+.progress {
+    border-radius: 10px;
+    background-color: #f0f0f0;
+}
+
+/* ปรับแต่ง dropdown */
+.form-select-lg, .form-control-lg {
+    border-radius: 0.5rem;
+    border: 1px solid #ddd;
+}
+.form-select-lg:focus, .form-control-lg:focus {
+    border-color: var(--brown);
+    box-shadow: 0 0 0 0.2rem rgba(139, 69, 19, 0.25);
+}
